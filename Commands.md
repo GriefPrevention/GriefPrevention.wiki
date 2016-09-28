@@ -1,6 +1,7 @@
 _-Wip, Maratx_
 
 **Player Commands**
+
 All of the permissions below start with "griefprevention.". For example, "restorenature" is "griefprevention.restorenature".
 
 | Command          | Description   | Alias | Perm  |
