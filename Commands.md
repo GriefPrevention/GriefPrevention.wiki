@@ -4,12 +4,12 @@ _-Wip, Maratx_
 
 | Command          | Description   | Alias | Perm  |
 | -------------    |:-------------:| -----:| -----:|
-| /AbandonClaim    | right-aligned | $1600 | $1600 |
-|/ClaimExplosions  | centered      |   $12 |   $12 |
-|/Trust | are neat |    $1 |    $1 |       |       |
-|/UnTrust	| are neat |    $1 |    $1 |       |       |
-|/AccessTrust| are neat |    $1 |    $1 |       |       |
-|/ContainerTrust| are neat |    $1 |    $1 |       |       |
+| /AbandonClaim    | Deletes the claim you're standing in. | $1600 | $1600 |
+|/ClaimExplosions  | Toggles if explosions are allowed in the claim. |   $12 |   $12 |
+|/Trust | are neat |    Gives another player permission to edit in your claim.	 |    $1 |       |       |
+|/UnTrust	| are neat |    Revokes any permissions granted to a player in your claim.	 |    $1 |       |       |
+|/AccessTrust| are neat |    Gives a player permission to use your buttons, levers, and beds.	 |    $1 |       |       |
+|/ContainerTrust| are neat |    Gives a player permission to use your buttons, levers, beds, crafting gear, containers, and animals. |    $1 |       |       |
 |/TrustList| are neat |    $1 |    $1 |       |       |
 |/SubdivideClaims| are neat |    $1 |    $1 |       |       |
 |/BasicClaims| are neat |    $1 |    $1 |       |       |
