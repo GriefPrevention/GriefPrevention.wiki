@@ -20,11 +20,11 @@ All of the permissions below start with "griefprevention.". For example, "restor
 |/AbandonAllClaims| Deletes all of your claims.	 |     |    $1 |       |       |
 |/BuyClaimBlocks| Converts server money to claim blocks.	 |    /BuyClaim	 |    $1 |       |       |
 |/SellClaimBlocks| Converts claim blocks to server money.	 |    /SellClaim	 |    $1 |       |       |
-|/GivePet| Gives away a tamed animal.	 |    $1 |    $1 |       |       |
+|/GivePet| Gives away a tamed animal.	 |     |    $1 |       |       |
 |/ClaimsList| Lists a player's claims and claim block details.	 |     |    $1 |       |       |
 |/IgnorePlayer| Ignores a target player's chat messages.	 |    /Ingore |    $1 |       |       |
 |/UnIgnorePlayer| Un-ignores a target player's chat messages.	 |    /UnIgnore |    $1 |       |       |
 |/IgnoredPlayerList| Lists all players currently ignored.	 |    /IgnoreList |    $1 |       |       |
-|/Siege| Besieges a player (disabled by default).	 |    $1 |     |       |       |
+|/Siege| Besieges a player (disabled by default).	 |     |   $1  |       |       |
 |/Trapped| Gets a player out of a land claim he's trapped inside.	 |     |    $1 |       |       |
 |/UnlockDrops| Allows other players to pick up items you dropped when you died. |     |    $1 |       |       |
