@@ -10,19 +10,19 @@ _-Wip, Maratx_
 |/UnTrust	| Revokes any permissions granted to a player in your claim. |    a	 |    $1 |       |       |
 |/AccessTrust| Gives a player permission to use your buttons, levers, and beds. |    a	 |    $1 |       |       |
 |/ContainerTrust| Gives a player permission to use your buttons, levers, beds, crafting gear, containers, and animals. |    asd |    $1 |       |       |
-|/TrustList| are neat |    $1 |    $1 |       |       |
-|/SubdivideClaims| are neat |    $1 |    $1 |       |       |
-|/BasicClaims| are neat |    $1 |    $1 |       |       |
-|/PermissionTrust| are neat |    $1 |    $1 |       |       |
-|/Untrust All| are neat |    $1 |    $1 |       |       |
-|/AbandonAllClaims| are neat |    $1 |    $1 |       |       |
-|/BuyClaimBlocks| are neat |    $1 |    $1 |       |       |
-|/SellClaimBlocks| are neat |    $1 |    $1 |       |       |
-|/GivePet| are neat |    $1 |    $1 |       |       |
-|/ClaimsList| are neat |    $1 |    $1 |       |       |
-|/IgnorePlayer| are neat |    $1 |    $1 |       |       |
-|/UnIgnorePlayer| are neat |    $1 |    $1 |       |       |
-|/IgnoredPlayerList| are neat |    $1 |    $1 |       |       |
-|/Siege| are neat |    $1 |    $1 |       |       |
-|/Trapped| are neat |    $1 |    $1 |       |       |
-|/UnlockDrops| are neat |    $1 |    $1 |       |       |
+|/TrustList| Lists the permissions for the claim you're standing in.	 |    $1 |    $1 |       |       |
+|/SubdivideClaims| Switches your shovel to subdivision mode, so you can subdivide your claims.	 |    $1 |    $1 |       |       |
+|/BasicClaims| Puts your shovel back in basic claims mode.	 |    $1 |    $1 |       |       |
+|/PermissionTrust| Grants a player permission to share his permission level with others.	 |    $1 |    $1 |       |       |
+|/Untrust All| Removes all permissions for all players in your claim.	 |    $1 |    $1 |       |       |
+|/AbandonAllClaims| Deletes all of your claims.	 |    $1 |    $1 |       |       |
+|/BuyClaimBlocks| Converts server money to claim blocks.	 |    $1 |    $1 |       |       |
+|/SellClaimBlocks| Converts claim blocks to server money.	 |    $1 |    $1 |       |       |
+|/GivePet| Gives away a tamed animal.	 |    $1 |    $1 |       |       |
+|/ClaimsList| Lists a player's claims and claim block details.	 |    $1 |    $1 |       |       |
+|/IgnorePlayer| Ignores a target player's chat messages.	 |    $1 |    $1 |       |       |
+|/UnIgnorePlayer| Un-ignores a target player's chat messages.	 |    $1 |    $1 |       |       |
+|/IgnoredPlayerList| Lists all players currently ignored.	 |    $1 |    $1 |       |       |
+|/Siege| Besieges a player (disabled by default).	 |    $1 |    $1 |       |       |
+|/Trapped| Gets a player out of a land claim he's trapped inside.	 |    $1 |    $1 |       |       |
+|/UnlockDrops| Allows other players to pick up items you dropped when you died. |    $1 |    $1 |       |       |
