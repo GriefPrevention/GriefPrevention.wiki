@@ -12,11 +12,11 @@ All of the permissions below start with "griefprevention.". For example, "restor
 |/UnTrust	| Revokes any permissions granted to a player in your claim. |    /ut	 |    $1 |       |       |
 |/AccessTrust| Gives a player permission to use your buttons, levers, and beds. |    /at	 |    $1 |       |       |
 |/ContainerTrust| Gives a player permission to use your buttons, levers, beds, crafting gear, containers, and animals. |    /ct |    $1 |       |       |
-|/TrustList| Lists the permissions for the claim you're standing in.	 |    $1 |    $1 |       |       |
+|/TrustList| Lists the permissions for the claim you're standing in.	 |     |    $1 |       |       |
 |/SubdivideClaims| Switches your shovel to subdivision mode, so you can subdivide your claims.	 |    /sc |    $1 |       |       |
 |/BasicClaims| Puts your shovel back in basic claims mode.	 |    /bc |    $1 |       |       |
 |/PermissionTrust| Grants a player permission to share his permission level with others.	 |    /pt |    $1 |       |       |
-|/Untrust All| Removes all permissions for all players in your claim.	 |    $1 |    $1 |       |       |
+|/Untrust All| Removes all permissions for all players in your claim.	 |     |    $1 |       |       |
 |/AbandonAllClaims| Deletes all of your claims.	 |     |    $1 |       |       |
 |/BuyClaimBlocks| Converts server money to claim blocks.	 |    /BuyClaim	 |    $1 |       |       |
 |/SellClaimBlocks| Converts claim blocks to server money.	 |    /SellClaim	 |    $1 |       |       |
