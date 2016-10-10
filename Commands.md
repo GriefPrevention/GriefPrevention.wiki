@@ -6,7 +6,7 @@ All of the permissions below start with "griefprevention.". For example, "restor
 
 | Command          | Description   | Alias | Perm  |
 | -------------    |:-------------:| -----:| -----:|
-| /AbandonClaim    | Deletes the claim you're standing in. | | $1600 |
+| /AbandonClaim    | Deletes the claim you're standing in. | | claims |
 |/ClaimExplosions  | Toggles if explosions are allowed in the claim. |    |   $12 |
 |/Trust | Gives another player permission to edit in your claim. |    /t	 |    $1 |       |       |
 |/UnTrust	| Revokes any permissions granted to a player in your claim. |    /ut	 |    $1 |       |       |
