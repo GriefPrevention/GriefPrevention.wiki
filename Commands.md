@@ -1,5 +1,3 @@
-_-Wip, Maratx_
-
 **Player Commands**
 
 All of the permissions below start with "griefprevention.". For example, "restorenature" is "griefprevention.restorenature".
@@ -28,3 +26,29 @@ All of the permissions below start with "griefprevention.". For example, "restor
 |/Siege| Besieges a player (disabled by default).	 |     |     |       | siege |
 |/Trapped| Gets a player out of a land claim he's trapped inside.	 |     |   |       | trapped      |
 |/UnlockDrops| Allows other players to pick up items you dropped when you died. |     |     |       |  unlockdrops  |
+
+**Admin Commands** (Updated 08.03.2017)
+| Command          | Description   | Alias | Perm  |
+| -------------    |:-------------:| -----:| -----:|
+| /RestoreNature | Switches the shovel tool to restoration mode. | | restorenature |
+|/RestoreNatureAggressive | Switches the shovel tool to aggressive restoration mode. | | restorenatureaggressive |
+|/RestoreNatureFill <Radius> | Switches the shovel tool to fill mode. | | restorenatureaggressive |
+|/IgnoreClaims | Toggles ignore claims mode. | | ignoreclaims |
+|/AdminClaims | Switches the shovel tool to administrative claims mode. | | adminclaims |
+|/DelteAllAdminClaims | Deletes all administrative claims. | | adminclaims |
+|/AdminClaimsList | Lists all administrative claims. | | adminclaims |
+|/AdjustBonusClaimBlocks <Player> <Amount> | Adds or subtracts bonus claim blocks for a player. | | adjustclaimblocks |
+|/AdjustBonusClaimBlocksAll <Player> <Amount> | Adds or subtracts bonus claim blocks for all online players. | | adjustclaimblocks |
+|/SetAccuredClaimBlocks <Player> <Amount> | Updates a player's accrued claim block total. | | adjustclaimblocks |
+|/DeleteClaim | Deletes the claim you're standing in, even if it's not your claim. | | deleteclaims |
+|/DeleteAllClaims <Player> | Deletes all of another player's claims. | | deleteclaims |
+|/DeathBlow | | | deathbow |
+|/SoftMute <Player> | Toggles whether a player's messages will only reach other soft-muted players. | | softmute |
+|/gpreload | Reloads Grief Prevention's configuration settings.  Does NOT totally reload the entire plugin. | | reload |
+|/TransferClaim <Player> | Converts an administrative claim to a private claim. | | transferclaim |
+|/ClaimsList <Player> | Lists information about a player's claim blocks and claims. | | claimlistother |
+|/Separate <Player1> <Player2> | Forces two players to ignore each other in chat. | | separate |
+|/ClaimBook <Player> | Gives a player a manual about claiming land. | | claimbook |
+|/DeleteClaimsInWorld <World> | Deletes all the claims in a world.  Only usable at the server console. | | deleteclaimsinworld |
+|/DeleteUserClaimsInWorld <world> | Deletes all the non-admin claims in a world.  Only usable at the server console. | | delteclaimsinworld |
+|/UnlockDrops | | | unlockothersdrops |
