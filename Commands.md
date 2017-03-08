@@ -28,6 +28,9 @@ All of the permissions below start with "griefprevention.". For example, "restor
 |/UnlockDrops| Allows other players to pick up items you dropped when you died. |     |     |       |  unlockdrops  |
 
 **Admin Commands** (Updated 08.03.2017)
+
+All of the permissions below start with "griefprevention.". For example, "restorenature" is "griefprevention.restorenature".
+
 | Command          | Description   | Alias | Perm  |
 | -------------    |:-------------:| -----:| -----:|
 | /RestoreNature | Switches the shovel tool to restoration mode. | | restorenature |
