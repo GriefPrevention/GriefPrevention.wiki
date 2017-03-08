@@ -27,8 +27,7 @@ All of the permissions below start with "griefprevention.". For example, "restor
 |/Trapped| Gets a player out of a land claim he's trapped inside.	 |     |   |       | trapped      |
 |/UnlockDrops| Allows other players to pick up items you dropped when you died. |     |     |       |  unlockdrops  
 
-  
-  
+
 
 #Admin Commands (Updated 08.03.2017)
 
