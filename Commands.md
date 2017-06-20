@@ -1,6 +1,6 @@
 # Player Commands
 
-All of the permissions below start with "griefprevention.". For example, "restorenature" is "griefprevention.restorenature".
+All of the permissions below start with "griefprevention.". For example, "restorenature" is "griefprevention.restorenature".  See the [[full list of permissions for more details|Permissions]].
 
 | Command          | Description   | Alias | Perm  |
 | -------------    |:-------------:| -----:| -----:|
@@ -31,7 +31,7 @@ All of the permissions below start with "griefprevention.". For example, "restor
 
 # Admin Commands (Updated 08.03.2017)
 
-All of the permissions below start with "griefprevention.". For example, "restorenature" is "griefprevention.restorenature".
+All of the permissions below start with "griefprevention.". For example, "restorenature" is "griefprevention.restorenature".  See the [[full list of permissions for more details|Permissions]].
 
 | Command          | Description   | Alias | Perm  |
 | -------------    |:-------------:| -----:| -----:|
