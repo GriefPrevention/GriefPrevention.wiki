@@ -55,5 +55,5 @@ All of the permissions below start with "griefprevention.". For example, "restor
 |/Separate <Player1> <Player2> | Forces two players to ignore each other in chat. | | separate |
 |/ClaimBook <Player> | Gives a player a manual about claiming land. | | claimbook |
 |/DeleteClaimsInWorld <World> | Deletes all the claims in a world.  Only usable at the server console. | | deleteclaimsinworld |
-|/DeleteUserClaimsInWorld <world> | Deletes all the non-admin claims in a world.  Only usable at the server console. | | delteclaimsinworld |
+|/DeleteUserClaimsInWorld <world> | Deletes all the non-admin claims in a world.  Only usable at the server console. | | deleteclaimsinworld |
 |/UnlockDrops | | | unlockothersdrops |
