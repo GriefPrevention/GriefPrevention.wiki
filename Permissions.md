@@ -23,3 +23,4 @@
 |griefprevention.siegeimmune | Makes a player immune to the /siege command. |
 |griefprevention.notignorable | Makes a player immune to the /ignore command. |
 |griefprevention.seeinactivity | Allows player to see how long a claim owner has been offline by using the claim investigation tool (default:stick). |
+| griefprevention.seeclaimsize | Allows player to see the size of another player's claim by using the claim investigation tool (default:stick) |
