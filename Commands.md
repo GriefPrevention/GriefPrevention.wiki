@@ -12,6 +12,7 @@ All of the permissions below start with "griefprevention.". For example, "restor
 |/ContainerTrust| Gives a player permission to use your buttons, levers, beds, crafting gear, containers, and animals. |    /ct |    $1 |       | claims  |
 |/TrustList| Lists the permissions for the claim you're standing in.	 |     |     |       | claims  |
 |/SubdivideClaims| Switches your shovel to subdivision mode, so you can subdivide your claims.	 |    /sc |     | claims |       |
+|/RestrictSubclaim| Restricts a subclaim, so that it inherits no permissions from the parent claim.	 |    /rsc |     | claims |       |
 |/BasicClaims| Puts your shovel back in basic claims mode.	 |    /bc |     |       | claims |
 |/PermissionTrust| Grants a player permission to share his permission level with others.	 |    /pt |     | claims |       |
 |/Untrust All| Removes all permissions for all players in your claim.	 |     |    $1 |       | claims |
