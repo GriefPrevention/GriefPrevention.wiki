@@ -35,27 +35,27 @@ All of the permissions below start with "griefprevention.". For example, "restor
 
 All of the permissions below start with "griefprevention.". For example, "restorenature" is "griefprevention.restorenature".  See the [[full list of permissions for more details|Permissions]].
 
-| Command          | Description   | Alias | Perm  |
+| Command | Description | Alias | Perm  |
 | -------------    |:-------------:| -----:| -----:|
-| /RestoreNature | Switches the shovel tool to restoration mode. | | restorenature |
-|/RestoreNatureAggressive | Switches the shovel tool to aggressive restoration mode. | | restorenatureaggressive |
-|/RestoreNatureFill <Radius> | Switches the shovel tool to fill mode. | | restorenatureaggressive |
-|/IgnoreClaims | Toggles ignore claims mode. | | ignoreclaims |
-|/AdminClaims | Switches the shovel tool to administrative claims mode. | | adminclaims |
-|/DelteAllAdminClaims | Deletes all administrative claims. | | adminclaims |
-|/AdminClaimsList | Lists all administrative claims. | | adminclaims |
-|/AdjustBonusClaimBlocks <Player> <Amount> | Adds or subtracts bonus claim blocks for a player. | | adjustclaimblocks |
-|/AdjustBonusClaimBlocksAll <Player> <Amount> | Adds or subtracts bonus claim blocks for all online players. | | adjustclaimblocks |
-|/SetAccuredClaimBlocks <Player> <Amount> | Updates a player's accrued claim block total. | | adjustclaimblocks |
-|/DeleteClaim | Deletes the claim you're standing in, even if it's not your claim. | | deleteclaims |
-|/DeleteAllClaims <Player> | Deletes all of another player's claims. | | deleteclaims |
-|/DeathBlow | | | deathbow |
-|/SoftMute <Player> | Toggles whether a player's messages will only reach other soft-muted players. | | softmute |
-|/gpreload | Reloads Grief Prevention's configuration settings.  Does NOT totally reload the entire plugin. | | reload |
-|/TransferClaim <Player> | Converts an administrative claim to a private claim. | | transferclaim |
-|/ClaimsList <Player> | Lists information about a player's claim blocks and claims. | | claimlistother |
-|/Separate <Player1> <Player2> | Forces two players to ignore each other in chat. | | separate |
-|/ClaimBook <Player> | Gives a player a manual about claiming land. | | claimbook |
-|/DeleteClaimsInWorld <World> | Deletes all the claims in a world.  Only usable at the server console. | | deleteclaimsinworld |
-|/DeleteUserClaimsInWorld <world> | Deletes all the non-admin claims in a world.  Only usable at the server console. | | deleteclaimsinworld |
-|/UnlockDrops | | | unlockothersdrops |
+| /RestoreNature | Switches the shovel tool to restoration mode. | /rn | restorenature |
+| /RestoreNatureAggressive | Switches the shovel tool to aggressive restoration mode. | /rna | restorenatureaggressive |
+| /RestoreNatureFill <Radius> | Switches the shovel tool to fill mode. | /rnf | restorenatureaggressive |
+| /IgnoreClaims | Toggles ignore claims mode. | /ic | ignoreclaims |
+| /AdminClaims | Switches the shovel tool to administrative claims mode. | /ac | adminclaims |
+| /DelteAllAdminClaims | Deletes all administrative claims. | | adminclaims |
+| /AdminClaimsList | Lists all administrative claims. | | adminclaims |
+| /AdjustBonusClaimBlocks <Player> <Amount> | Adds or subtracts bonus claim blocks for a player. | /acb | adjustclaimblocks |
+| /AdjustBonusClaimBlocksAll <Player> <Amount> | Adds or subtracts bonus claim blocks for all online players. | | adjustclaimblocks |
+| /SetAccuredClaimBlocks <Player> <Amount> | Updates a player's accrued claim block total. | /scb | adjustclaimblocks |
+| /DeleteClaim | Deletes the claim you're standing in, even if it's not your claim. | /dc | deleteclaims |
+| /DeleteAllClaims <Player> | Deletes all of another player's claims. | | deleteclaims |
+| /DeathBlow | | | deathbow |
+| /SoftMute <Player> | Toggles whether a player's messages will only reach other soft-muted players. | | softmute |
+| /GPreload | Reloads Grief Prevention's configuration settings.  Does NOT totally reload the entire plugin. | | reload |
+| /TransferClaim <Player> | Converts an administrative claim to a private claim. | | transferclaim |
+| /ClaimsList <Player> | Lists information about a player's claim blocks and claims. | | claimlistother |
+| /Separate <Player1> <Player2> | Forces two players to ignore each other in chat. | | separate |
+| /ClaimBook <Player> | Gives a player a manual about claiming land. | | claimbook |
+| /DeleteClaimsInWorld <World> | Deletes all the claims in a world.  Only usable at the server console. | | deleteclaimsinworld |
+| /DeleteUserClaimsInWorld <world> | Deletes all the non-admin claims in a world.  Only usable at the server console. | | deleteclaimsinworld |
+| /UnlockDrops | | | unlockothersdrops |
