@@ -6,6 +6,7 @@ Grief Prevention is a Minecraft server plugin which stops grief before it starts
 * [Download now](https://github.com/TechFortress/GriefPrevention/releases) - [![Downloads](https://img.shields.io/github/downloads/TechFortress/GriefPrevention/total.svg)](https://github.com/TechFortress/GriefPrevention/releases)
 * [[Commands]] - Grief Prevention provides a range of commands for players and administrators
 * [[Permissions]]  - fine-grained permissions control to decide exactly what you want people to be able to do
+* [[Administrator's-Guide]] - a more detailed guide for admins/staff of servers using Grief Prevention
 
 ## Want to help?
 
