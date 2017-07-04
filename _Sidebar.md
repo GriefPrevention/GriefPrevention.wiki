@@ -1,7 +1,8 @@
 # Pages
-- version 20 coming soon^tm
+- version 20 coming soon
+
 # Legacy (version 16.x)
-- [https://github.com/TechFortress/GriefPrevention/wiki/Administrator's-Guide](Administrator's Guide)
-- [https://github.com/TechFortress/GriefPrevention/wiki/Commands](Commands)
-- [https://github.com/TechFortress/GriefPrevention/wiki/Features](Features)
-- [https://github.com/TechFortress/GriefPrevention/wiki/Permissions](Permissions)
+- [Administrator's Guide](https://github.com/TechFortress/GriefPrevention/wiki/Administrator's-Guide)
+- [Commands](https://github.com/TechFortress/GriefPrevention/wiki/Commands)
+- [Features](https://github.com/TechFortress/GriefPrevention/wiki/Features)
+- [Permissions](https://github.com/TechFortress/GriefPrevention/wiki/Permissions)
