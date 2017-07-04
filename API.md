@@ -3,3 +3,5 @@
 # Events
 
 - [AccureClaimBlocksEvent](https://github.com/TechFortress/GriefPrevention/blob/master/src/me/ryanhamshire/GriefPrevention/events/AccrueClaimBlocksEvent.java) - Can be used to alter how many blocks are delivered to a player.
+
+FYI: not documenting API for legacy (version 16) - encourage developers to build against version 20
