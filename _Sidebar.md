@@ -1,7 +1,7 @@
 # Pages
 - version 20 coming soon
 
-# Legacy (version 16.x)
+### Legacy (version 16.x)
 - [Administrator's Guide](https://github.com/TechFortress/GriefPrevention/wiki/Administrator's-Guide)
 - [Commands](https://github.com/TechFortress/GriefPrevention/wiki/Commands)
 - [Features](https://github.com/TechFortress/GriefPrevention/wiki/Features)
