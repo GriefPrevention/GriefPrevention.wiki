@@ -1,4 +1,4 @@
-# Configure MySQL
+### Configure MySQL
 Edit `plugins/GriefPreventionData/config.yml` and locate the following:
 
 ```
