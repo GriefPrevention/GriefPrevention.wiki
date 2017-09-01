@@ -6,3 +6,4 @@
 - [Commands](https://github.com/TechFortress/GriefPrevention/wiki/Commands)
 - [Features](https://github.com/TechFortress/GriefPrevention/wiki/Features)
 - [Permissions](https://github.com/TechFortress/GriefPrevention/wiki/Permissions)
+- [Addons](https://github.com/TechFortress/GriefPrevention/wiki/Addons)
