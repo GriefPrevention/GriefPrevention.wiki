@@ -53,7 +53,7 @@ All of the permissions below start with "griefprevention.". For example, "restor
 | /SoftMute <Player> | Toggles whether a player's messages will only reach other soft-muted players. | | softmute |
 | /GPreload | Reloads Grief Prevention's configuration settings.  Does NOT totally reload the entire plugin. | | reload |
 | /TransferClaim <Player> | Converts an administrative claim to a private claim. | | transferclaim |
-| /ClaimsList <Player> | Lists information about a player's claim blocks and claims. | | claimlistother |
+| /ClaimsList <Player> | Lists information about a player's claim blocks and claims. | | claimslistother |
 | /Separate <Player1> <Player2> | Forces two players to ignore each other in chat. | | separate |
 | /ClaimBook <Player> | Gives a player a manual about claiming land. | | claimbook |
 | /DeleteClaimsInWorld <World> | Deletes all the claims in a world.  Only usable at the server console. | | deleteclaimsinworld |
