@@ -6,6 +6,6 @@
 ### Legacy (version 16.x)
 - [Administrator's Guide](https://github.com/TechFortress/GriefPrevention/wiki/Administrator's-Guide)
 - [Commands](https://github.com/TechFortress/GriefPrevention/wiki/Commands)
-- [Features](https://github.com/TechFortress/GriefPrevention/wiki/Features)
+- [Features]((GP-Legacy)-Features)
 - [Permissions](https://github.com/TechFortress/GriefPrevention/wiki/Permissions)
 - [Addons](https://github.com/TechFortress/GriefPrevention/wiki/Addons)
