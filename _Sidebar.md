@@ -9,3 +9,4 @@
 - [Features]((GP-Legacy)-Features)
 - [Permissions](https://github.com/TechFortress/GriefPrevention/wiki/Permissions)
 - [Addons](https://github.com/TechFortress/GriefPrevention/wiki/Addons)
+- [[Setup and Configuration|Setup-and-Configuration]]
