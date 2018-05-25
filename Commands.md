@@ -42,7 +42,7 @@ All of the permissions below start with "griefprevention.". For example, "restor
 | /RestoreNatureFill <Radius> | Switches the shovel tool to fill mode. | /rnf | restorenatureaggressive |
 | /IgnoreClaims | Toggles ignore claims mode. | /ic | ignoreclaims |
 | /AdminClaims | Switches the shovel tool to administrative claims mode. | /ac | adminclaims |
-| /DelteAllAdminClaims | Deletes all administrative claims. | | adminclaims |
+| /DeleteAllAdminClaims | Deletes all administrative claims. | | adminclaims |
 | /AdminClaimsList | Lists all administrative claims. | | adminclaims |
 | /AdjustBonusClaimBlocks <Player> <Amount> | Adds or subtracts bonus claim blocks for a player. | /acb | adjustclaimblocks |
 | /AdjustBonusClaimBlocksAll <Player> <Amount> | Adds or subtracts bonus claim blocks for all online players. | | adjustclaimblocks |
