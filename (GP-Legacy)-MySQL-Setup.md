@@ -1,3 +1,5 @@
+**Warning:** It is **not** recommended to use SQL storage for GriefPrevention! It is recommended that you stick with the default flatfile storage!
+
 ### Configure MySQL
 Edit `plugins/GriefPreventionData/config.yml` and locate the following:
 
