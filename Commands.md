@@ -31,7 +31,7 @@ All of the permissions below start with "griefprevention.". For example, "restor
 
 
 
-# Admin Commands (Updated 08.03.2017)
+# Admin Commands
 
 All of the permissions below start with "griefprevention.". For example, "restorenature" is "griefprevention.restorenature".  See the [[full list of permissions for more details|Permissions]].
 
