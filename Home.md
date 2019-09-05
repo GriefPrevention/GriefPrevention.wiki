@@ -11,4 +11,4 @@ Grief Prevention is a Minecraft server plugin which stops grief before it starts
 
 ## Want to help?
 
-Feel free to help migrate documents from dev.bukkit.org into this GitHub wiki: https://dev.bukkit.org/bukkit-plugins/grief-prevention/pages/
+Feel free to help migrate documents from dev.bukkit.org into this GitHub wiki: https://dev.bukkit.org/bukkit-plugins/grief-prevention/pages
