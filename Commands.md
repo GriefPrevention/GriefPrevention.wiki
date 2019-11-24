@@ -46,7 +46,7 @@ All of the permissions below start with "griefprevention.". For example, "restor
 | /AdminClaimsList | Lists all administrative claims. | | adminclaims |
 | /AdjustBonusClaimBlocks <Player> <Amount> | Adds or subtracts bonus claim blocks for a player. | /acb | adjustclaimblocks |
 | /AdjustBonusClaimBlocksAll <Player> <Amount> | Adds or subtracts bonus claim blocks for all online players. | | adjustclaimblocks |
-| /SetAccuredClaimBlocks <Player> <Amount> | Updates a player's accrued claim block total. | /scb | adjustclaimblocks |
+| /SetAccruedClaimBlocks <Player> <Amount> | Updates a player's accrued claim block total. | /scb | adjustclaimblocks |
 | /DeleteClaim | Deletes the claim you're standing in, even if it's not your claim. | /dc | deleteclaims |
 | /DeleteAllClaims <Player> | Deletes all of another player's claims. | | deleteclaims |
 | /DeathBlow | | | deathbow |
