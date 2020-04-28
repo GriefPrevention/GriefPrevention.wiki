@@ -20,3 +20,9 @@ Change To:
 ```
 
 Replace your `MYSQL_HOSTNAME`, `MYSQL_DATABASE`, `MYSQL_USERNAME`, and `MYSQL_PASSWORD` with the information your hosting service provides.
+
+
+---
+
+# Reverting back to flatfile
+This is a completely-untested script so use at your own risk. https://gist.github.com/ar00n/f1ac69dd52554e56f012c8d631bed5d7
