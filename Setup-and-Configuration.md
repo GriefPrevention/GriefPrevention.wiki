@@ -309,3 +309,15 @@ If your economy integration doesn't seem to be working after initial setup, chec
 # Non-Standard World Support
 
 Bukkit doesn't always tell plugins the right value for sea level, so if your world has non-standard sea level, you should specify your actual sea level in the config file (`SeaLevelOverride`). For worlds where sea level is at a 'normal' place, leave the setting at -1 and GriefPrevention will just ask Bukkit. GP uses this setting to decide, for example, whether or not a creeper can destroy a block and how deeply `/RestoreNature` should reach.
+
+---
+
+# PistonMovement
+
+Configuration option `GriefPrevention.PistonMovement`
+  * `EVERYWHERE`: Pistons can be used everywhere. All blocks moved are checked to ensure that they do not enter into a claim that is not owned by the owner of the piston's claim.
+  * `EVERYWHERE_SIMPLE`: Pistons can be used everywhere. Instead of checking every block moved, the zone surrounding all moved blocks is checked. As long as no part of the zone overlaps a claim with a different owner, pistons are allowed to move freely. This means that certain non-threatening movements will be blocked, but it handles more complex structures much faster.
+Example of a valid but blocked piston:
+![image](https://user-images.githubusercontent.com/1353270/89216742-f4fa2180-d598-11ea-9640-ac29c02f9ecf.png)
+  * `CLAIMS_ONLY` (default): Pistons may only be used inside claims. If blocks outside of the claim that the piston is in are affected (even if the owner is the same!) the piston movement is blocked. This is the only mode that completely prevents pushing blocks out of claims.
+  * `IGNORED`: Pistons are not checked. Griefers can use flying machines to destroy or disrupt your builds.
