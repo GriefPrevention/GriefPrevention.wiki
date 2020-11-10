@@ -274,7 +274,6 @@ Turn this on if you want players to be able to toss items on the ground during c
 `PvP.CombatTimeoutSeconds: 15`
 
 The number of seconds after the last PvP damage, during which a player is still considered "in combat". This prevents him from logging out without penalty, dropping items, accessing containers, etc.
-Mod Support
 
 # Economy Integration
 
