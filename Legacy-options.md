@@ -1,4 +1,4 @@
-> These configuration nodes were removed and no longer exist in the current version of GriefPrevention. They remain here to serve as "legacy documentation."
+**These configuration nodes were removed and no longer exist in the current version of GriefPrevention. They remain here to serve as "legacy documentation."**
 
 TODO: move old piston option, nether portal creation
 
