@@ -2,7 +2,7 @@
 
 TODO: move old piston option, nether portal creation
 
-## Mods
+## Mod Support
 
 These configuration variables were created to support server mods, like Tekkit, IndustrialCraft, BuildCraft, RedPower, and so on. If you don't know what any of that is, then these are not for you. :)
 
