@@ -1,3 +1,5 @@
+**FYI** this is quite a dated FAQ I copied over from bukkitdev, a lot of the answers are covered more or less by well-maintained addons today.
+
 <h2 id="w-my-survival-mode-players-are-required-to-claim-land">My <strong>survival </strong>mode players are required to claim land before they can build. Why?</h2>
 <p>Check your config file. Make sure your survival worlds are NOT listed under "creative rules worlds".</p>
 <h2 id="w-my-creative-mode-players-are-required-to-claim-land">My <strong>creative</strong> mode players are required to claim land before they can build. Why?</h2>
