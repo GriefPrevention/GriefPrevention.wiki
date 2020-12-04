@@ -277,7 +277,7 @@ The number of seconds after the last PvP damage, during which a player is still 
 
 # Economy Integration
 
-If you have the Vault plugin installed AND a Vault-compatible economy plugin installed (see the Vault page for a list), then you may allow players to buy and/or sell claim blocks using server currency by setting the buy and sell values in the config file. By default, all players will be able to buy and sell - if you'd like to restrict that to only some players, then take away the `griefprevention.buysellclaimb­locks` permission from any players or player groups who should not be allowed to buy and sell claim allowance.
+If you have the Vault plugin installed AND a Vault-compatible economy plugin installed (see the Vault page for a list), then you may allow players to buy and/or sell claim blocks using server currency by setting the buy and sell values in the config file `GriefPrevention.Economy.ClaimBlocksPurchaseCost`. By default, all players will be able to buy and sell - if you'd like to restrict that to only some players, then take away the `griefprevention.buysellclaimb­locks` permission from any players or player groups who should not be allowed to buy and sell claim allowance.
 
 If your economy integration doesn't seem to be working after initial setup, check your boot logs for hints about the problem.
 
