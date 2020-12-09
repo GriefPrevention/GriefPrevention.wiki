@@ -2,7 +2,9 @@
 
 **[https://docs.griefprevention.com](https://docs.griefprevention.com)**
 
-If you're looking for the legacy documentation though, that's here: [[Legacy-Documentation-Homepage]]-->
+---
+
+If you're looking for the legacy documentation though, that's over here: [[Legacy-Home]]-->
 
 # Welcome to the GriefPrevention wiki!
 
