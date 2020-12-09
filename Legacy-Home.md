@@ -1,6 +1,6 @@
-# Welcome to the documentation homepage for Legacy GriefPrevention (Legacy includes version 16 and lower).
+# Welcome to the documentation homepage for GriefPrevention Legacy  (Legacy includes version 16 and lower).
 
-**Legacy GriefPrevention is end-of-life; this means there is no official support for GriefPrevention version 16. We encourage both server operators and developers to use the newer versions of GriefPrevention.** That being said, this version will continue to accept any PRs from the community containing bugfixes or minor additions for legacy users that haven't yet migrated to the current version.
+**GriefPrevention Legacy is end-of-life; this means there is no official support for GriefPrevention version 16. We encourage both server operators and developers to use the newer versions of GriefPrevention.** That being said, this version will continue to accept any PRs from the community containing bugfixes or minor additions for legacy users that haven't yet migrated to the current version.
 
 * [[Features]]
 * [[Commands]] - Grief Prevention provides a range of commands for players and administrators
