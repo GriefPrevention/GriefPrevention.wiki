@@ -4,7 +4,7 @@
 
 ---
 
-If you're looking for the legacy documentation though, that's over here: [[Legacy-Home]]-->
+If you're looking for the legacy documentation though, that's over here: [[v16-Home]]-->
 
 # Welcome to the GriefPrevention wiki!
 
