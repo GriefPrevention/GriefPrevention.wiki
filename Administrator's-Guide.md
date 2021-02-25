@@ -41,7 +41,7 @@ Required Permission: `griefprevention.adjustclaimblocks`
 
 You may use `/adjustbonusclaimblocks <player> <amount>` to add or reduce the claim blocks available to a player. You might use this as a reward for winning a competition or creating a really impressive build, or as a monetization strategy to help offset your server expenses (charging real money for bonus claim blocks). Unlike accrued claim blocks which are limited by a config variable, there's no limit on bonus claim blocks.
 
-You may also grant bonus claim blocks based on permissions. For example, `/acb [myservergroups.builders] 5000` to grant everyone with the `myservergroups.builders` permission 5,000 claim blocks. This is not a one-time operation - players who get the permission in the future will also get the bonus, and will lose the bonus if they lose the permission.
+You may also grant bonus claim blocks based on permissions. For example, `/acb [myservergroups.builders] 5000` (make sure to include the square brackets) to grant everyone with the `myservergroups.builders` permission 5,000 claim blocks. This is not a one-time operation - players who get the permission in the future will also get the bonus, and will lose the bonus if they lose the permission.
 
 You may also set accrued blocks with `/adjustaccruedclaimblocks`.
 
