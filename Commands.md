@@ -21,7 +21,7 @@ All of the permissions below start with "griefprevention.". For example, "restor
 | /SellClaimBlocks | Converts claim blocks to server money. | /SellClaim | buysellclaimblocks |
 | /GivePet | Gives away a tamed animal. | | givepet |
 | /ClaimsList | Lists a player's claims and claim block details. | | claims |
-| /IgnorePlayer | Ignores a target player's chat messages. | /Ingore | ignore |
+| /IgnorePlayer | Ignores a target player's chat messages. | /Ignore | ignore |
 | /UnIgnorePlayer | Un-ignores a target player's chat messages. | /UnIgnore | ignore |
 | /IgnoredPlayerList | Lists all players currently ignored. | /IgnoreList | ignore |
 | /Siege | Besieges a player (disabled by default). | | siege |
