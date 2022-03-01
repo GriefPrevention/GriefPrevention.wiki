@@ -1,12 +1,8 @@
-<!--# The GriefPrevention Documentation has moved here: https://docs.griefprevention.com
+# The GriefPrevention Documentation has moved here: https://docs.griefprevention.com
 
 **[https://docs.griefprevention.com](https://docs.griefprevention.com)**
 
----
-
-If you're looking for the legacy documentation though, that's over here: [[v16-Home]]-->
-
-# Welcome to the GriefPrevention wiki!
+<!-- # Welcome to the GriefPrevention wiki!
 
 Grief Prevention is a Minecraft server plugin which stops grief before it starts automatically without any effort from administrators, and with very little (self service) effort from players. Solve all your grief problems with a single download, no database, and no configuration step (the default configuration is sane and will likely be all you need, but of course everything is configurable and fine-tuneable to your liking).
 
@@ -18,4 +14,4 @@ Grief Prevention is a Minecraft server plugin which stops grief before it starts
 * [[Setup and Configuration]] - how to configure GP to your particular requirements (although the defaults will suit most!)
 * [FAQ](https://github.com/TechFortress/GriefPrevention/issues/752) - Frequently Asked Questions/Reported "Issues."
 
-## Still have questions? Check the [FAQ!](https://github.com/TechFortress/GriefPrevention/issues/752)
+## Still have questions? Check the [FAQ!](https://github.com/TechFortress/GriefPrevention/issues/752) -->
