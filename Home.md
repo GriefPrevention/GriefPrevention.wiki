@@ -1,6 +1,6 @@
 # The GriefPrevention Documentation has moved here: https://docs.griefprevention.com
 
-Current Documentation: **[https://docs.griefprevention.com](https://docs.griefprevention.com)**
+**Current Documentation: [https://docs.griefprevention.com](https://docs.griefprevention.com)**
 
 Legacy version documentation (version 16) can be found at <https://legacy.griefprevention.com>
 
